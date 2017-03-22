@@ -12,3 +12,5 @@ Here is a brief overview for how to setup a program:
 1. 1. Fix **Program** name and readd pictures for the **Program** and **Prizes**.
 1. 1. Look it over to make sure all seems well.
 1. Publish the **Program** to make it appear for the public on the SRP-Live site.
+
+Links and other testing information can be found in the [Custom SRP Program Setup Info](https://docs.google.com/a/schlowlibrary.org/document/d/1Rwe3cMihdZMYznph-9XNA92tSGdEQneG94MybYN__K8/edit?usp=sharing).
