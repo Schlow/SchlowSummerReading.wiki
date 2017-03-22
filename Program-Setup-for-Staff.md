@@ -1,6 +1,6 @@
 Here is a brief overview for how to setup a program:
 <ol>
-<li>Create **Program** in the admin side of SRP-Dev for testing</li>
+<li>Create <strong>Program</strong> in the admin side of SRP-Dev for testing</li>
 <ol>
 <li>Create (or load template for) **Reading Log**</li>
 <li>Create **Registration Questions**</li>
