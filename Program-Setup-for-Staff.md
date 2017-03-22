@@ -1,6 +1,6 @@
 Here is a brief overview for how to setup a program that you'll want to keep in mind while planning:
 
-1. Create **Program** in the admin side of SRP-Dev for testing
+1. ### Create **Program** in the admin side of SRP-Dev for testing
 1. 1. Create (or load template for) **Reading Log**
 1. 1. Create **Registration Questions**
 1. 1. Create **Prizes** (tickets, prize drawing entries, etc.)
