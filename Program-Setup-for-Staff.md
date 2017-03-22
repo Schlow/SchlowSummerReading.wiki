@@ -11,6 +11,6 @@ Here is a brief overview for how to setup a program:
 1. 1. When you know the program is working correctly, export it and make sure you keep copies of all pictures you used in it.
 
 1. Import **Program** to the admin side of SRP-Live
-1. Fix **Program** name and readd pictures for the **Program** and **Prizes**
-1. Look it over to make sure all seems well
+1. 1. Fix **Program** name and readd pictures for the **Program** and **Prizes**
+1. 1. Look it over to make sure all seems well
 1. Publish the **Program** to make it appear for the public on the SRP-Live site
