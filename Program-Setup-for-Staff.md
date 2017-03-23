@@ -42,18 +42,17 @@ Types of Reading Logs:
 * * *Logs cannot be submitted for days in the future -- only the current day and past days.
 * * * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
 * * You can use the Consecutive Days read Quest function with this log.
+
 ![The reading log field setup screen](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog2.jpg)
-
-
 Field Types: 
-After you select the type, you can select the fields to add to it (what questions/boxes you want them to fill in). Each field can be required or not required.
+After you select the type, you can select the fields to add to the log (what questions/boxes you want them to fill in). Each field can be required or not required.
 * Short Answer (Titles, authors, etc.)
 * Long Answer (Book reviews, plot summaries, favorite character, etc.)
 * Date (Puts in a small calendar and day for date selection. This field is useful for the Regular Reading Log).
 * Number (Minutes read, Pages, etc.)
 * * **You can designate a minimum or maximum value for the number field.** 
 * * *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutes in a day)
-* * If a patron enters something like 2.56, the .56 will be automatically discarded leaving only 2.
+* * If a patron enters something like 2.56, the .56 will be automatically discarded.
 * Checkbox (The name should be the question you want answered by checking a box for yes or leaving it blank for no).
 * * Ex. "Did you read 20 minutes today?" or "Are you done reading for today?"
 * * If your reading log type is the Daily Reading Log, use the "Required" option for Checkbox to prevent issues where a patron submits the reading log too early and hasn't done everything for that day yet. 
@@ -73,9 +72,38 @@ After you select the type, you can select the fields to add to it (what question
 
 ## <a name="prizes">Prizes</a>
 
+You need to create your Prizes before you create the Quests to award them.
+
+Prize Types: 
+Depending on whether you are setting up Prize Drawing entries, or a physical prize the patron will come in to claim, you'll do it slightly differently. **Remember to click the "Visible to Users?" box so it shows up for patrons.** There may be instances where you will want to hide prize drawings after they have been awarded & picked up.
+
+* Physical Prize (Tickets, coupons, free book, etc.)
+
+![First prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprizes1.jpg)
+
+![Second prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprizes2.jpg)
+
+* Prize Drawing entries
+* Remember to click the "Prize displays as entry" box to make it entries instead of a physical prize.
+* * If you want the patrons to select which prizes they want to be eligible to win via these entries, **do not include those in this Prize Drawing entry setup.** You'll need to create a second prize, which will be set up as a physical prize. On that second prize, you'll fill in the choices.
+
+
+![First prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries1.jpg)
+
+![Second prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master
+/prizeentries2.jpg)
+
+![Third prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries3.jpg)
 ***
 
 ## <a name="quests">Quests</a>
+
+After your prizes are setup, you can begin to create Quests -- the rules for when the program will award the prize to the patrons.
+
+Quest Types:
+* Quest
+* Interactive Quest
+* Mini-Programs
 
 ***
 
