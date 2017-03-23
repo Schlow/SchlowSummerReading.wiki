@@ -30,7 +30,7 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 ![The reading log setup screen](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog1.jpg)
 
-**If you plan to reuse your reading log in the future, click on Create New Template at the bottom. Then you can load the Reading log from the template into your program.
+**If you plan to reuse your reading log in the future, click on Create New Template at the bottom. Then, after you create your Reading log, you can load it into your program from the Template.
 
 Types of Reading Logs:
 * Regular Reading Log:
