@@ -34,15 +34,15 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 Types of Reading Logs:
 * Regular Reading Log:
-* * Patrons can submit reading logs for the same day multiple times.
-* * * Ideal when you want to know titles, authors, and other information about what patrons are reading.
-* * You can use the Date field as the date read.
-* * **You cannot use the "Consecutive Days Read" Quest function with this log.**
+  * Patrons can submit reading logs for the same day multiple times.
+    * Ideal when you want to know titles, authors, and other information about what patrons are reading.
+  * You can use the Date field as the date read.
+  * **You cannot use the "Consecutive Days Read" Quest function with this log.**
 * Daily Reading Log:
-* * Patrons can click on a day and fill in the fields ONCE for every day of the program.
-* * *Logs cannot be submitted for days in the future -- only the current day and past days.
-* * * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
-* * You can use the Consecutive Days read Quest function with this log.
+  * Patrons can click on a day and fill in the fields ONCE for every day of the program.
+    *Logs cannot be submitted for days in the future -- only the current day and past days.
+    * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
+  * You can use the Consecutive Days read Quest function with this log.
 
 ![The reading log field setup screen](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog2.jpg)
 Field Types: 
@@ -51,15 +51,15 @@ After you select the type, you can select the fields to add to the log (what que
 * Long Answer (Book reviews, plot summaries, favorite character, etc.)
 * Date (Puts in a small calendar and day for date selection. This field is useful for the Regular Reading Log).
 * Number (Minutes read, Pages, etc.)
-* * **You can designate a minimum or maximum value for the number field.** 
-* * *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutes in a day)
-* * If a patron enters something like 2.56, the .56 will be automatically discarded.
+  * **You can designate a minimum or maximum value for the number field.** 
+  * *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutes in a day)
+  * If a patron enters something like 2.56, the .56 will be automatically discarded.
 * Checkbox (The name should be the question you want answered by checking a box for yes or leaving it blank for no).
-* * Ex. "Did you read 20 minutes today?" or "Are you done reading for today?"
-* * If your reading log type is the Daily Reading Log, use the "Required" option for Checkbox to prevent issues where a patron submits the reading log too early and hasn't done everything for that day yet. 
-* * *I.E. When a patron has only read 15 minutes (and not 20) and the Checkbox is required, they will see they cannot submit the log that day until they can say they've read 20 minutes. **If it isn't required, they can leave it unchecked, submit it, and then never be able to get credit for the 20 minutes they've read.**
+  * Ex. "Did you read 20 minutes today?" or "Are you done reading for today?"
+  * If your reading log type is the Daily Reading Log, use the "Required" option for Checkbox to prevent issues where a patron submits the reading log too early and hasn't done everything for that day yet. 
+    *I.E. When a patron has only read 15 minutes (and not 20) and the Checkbox is required, they will see they cannot submit the log that day until they can say they've read 20 minutes. **If it isn't required, they can leave it unchecked, submit it, and then never be able to get credit for the 20 minutes they've read.**
 * Dropdown (You can enter multiple options to choose from a drop down list)
-* * The name will be the question or prompt. After you add it, a "Choices" box will appear that you can use to add all the possible dropdown selections.
+  * The name will be the question or prompt. After you add it, a "Choices" box will appear that you can use to add all the possible dropdown selections.
 ![Reading log field types created, and choices box for Dropdown option is visible.](hhttps://github.com/Schlow/SchlowSummerReading/blob/master/readinglog3.jpg)
 * *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 
