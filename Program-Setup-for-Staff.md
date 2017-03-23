@@ -19,7 +19,7 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 ## <a name="programcreation">Program Creation</a>
 
-![A picture describing the first screen of the Program setup Wizard.](https://drive.google.com/file/d/0B7iE1bCDJoQUU3NFd2RwQS1JV2s/view?usp=sharing)
+![The first screen of the Program setup Wizard](https://drive.google.com/file/d/0B7iE1bCDJoQUU3NFd2RwQS1JV2s/view?usp=sharing)
 
 ***
 
