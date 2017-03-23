@@ -124,8 +124,7 @@ Quest Types:
 * * Each box can be either a Text or Number field.
 ![First Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest1.jpg)
 
-![Second Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master
-/miniprogquest2.jpg)
+![Second Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest2.jpg)
 
 ![Third Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest3.jpg)
 
