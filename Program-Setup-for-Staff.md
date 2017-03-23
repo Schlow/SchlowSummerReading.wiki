@@ -30,12 +30,27 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 ![The reading log setup screen](https://lh3.googleusercontent.com/3iLtqIUCbzJDL0qhPUDChuY626OuBoMaMkdAIL80GQSj5ZuoSH2xCHgcVnjtsKCpaRxaIoI3DhtHLKM=w1600-h752)
 
 Types of Reading Logs:
-Regular Reading Log:
-* Patrons can submit reading logs for the same day multiple times.
-* * Ideal when you want to know what titles, authors, and other information about what patrons are reading.
-* You can use the Date field as the date read.
-* **You cannot use the Consecutive Days read function with this log.**
+* Regular Reading Log:
+* * Patrons can submit reading logs for the same day multiple times.
+* * * Ideal when you want to know titles, authors, and other information about what patrons are reading.
+* * You can use the Date field as the date read.
+* * **You cannot use the Consecutive Days read function with this log.**
+* Daily Reading Log:
+* * Patrons can click on a day and fill in the fields ONCE for every day of the program (up to the current day or the end of the program).
+* * * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
+* * You can use the Consecutive Days read Quest function with this log.
+![The reading log field setup screen](https://lh5.googleusercontent.com/xiYOEqKvO8OccDftFKKWiQErSuKjljNrkIDYoqPuCOeVt3QoKkNk3q66614CfjKx29rCns8Y5atxS-0=w1600-h752)
 
+After you select the type, you can select the fields to add to it (what questions/boxes you want them to fill in).
+* Short Answer (Titles, authors, etc.)
+* Long Answer (Book reviews, plot summaries, favorite character, etc.)
+* Date (Puts in a small calendar and day for date selection. This field is useful for the Regular Reading Log).
+* Number (Minutes read, Pages, etc.
+* * If a patron enters something like 2.56, the .56 will be automatically discarded leaving only 2.
+* Checkbox (You can enter a question the patron can answer by checking a box or leaving it blank).
+* Dropdown (You can enter multiple options to choose from a drop down list)
+* **For number fields, you can designate a minimum or maximum value.** 
+* *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutesin a day)
 
 
 ***
