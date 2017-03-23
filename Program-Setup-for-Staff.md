@@ -65,9 +65,13 @@ After you select the type, you can select the fields to add to the log (what que
 
 ![Choices for the dropdown reading log option.](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog4.jpg)
 
+[Return to top](#top)
+
 ***
 
 ## <a name="registrationquestions">Registration Questions</a>
+
+[Return to top](#top)
 
 ***
 
@@ -94,6 +98,9 @@ Set up will be slightly different for a Prize Drawing entries versus a physical 
 ![Second prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries2.jpg)
 
 ![Third prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries3.jpg)
+
+[Return to top](#top)
+
 ***
 
 ## <a name="quests">Quests</a>
@@ -121,11 +128,17 @@ Quest Types:
 /miniprogquest2.jpg)
 
 ![Third Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest3.jpg)
+
+[Return to top](#top)
+
 ***
 
 ## <a name="exportimport">Export/Import Program</a>
+
+[Return to top](#top)
 
 ***
 
 ## <a name="publish">Publish</a>
 
+[Return to top](#top)
