@@ -27,12 +27,12 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 ## <a name="readinglog">Reading Log</a>
 
-Types of Reading Logs:
 ![The reading log setup screen](https://lh3.googleusercontent.com/3iLtqIUCbzJDL0qhPUDChuY626OuBoMaMkdAIL80GQSj5ZuoSH2xCHgcVnjtsKCpaRxaIoI3DhtHLKM=w1600-h752)
 
+Types of Reading Logs:
 Regular Reading Log:
 * Patrons can submit reading logs for the same day multiple times.
-** Ideal when you want to know what titles, authors, and other information about what patrons are reading.
+* * Ideal when you want to know what titles, authors, and other information about what patrons are reading.
 * You can use the Date field as the date read.
 * **You cannot use the Consecutive Days read function with this log.**
 
