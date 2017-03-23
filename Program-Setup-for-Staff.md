@@ -63,7 +63,7 @@ After you select the type, you can select the fields to add to it (what question
 ![Reading log field types created, and choices box for Dropdown option is visible.](https://lh3.googleusercontent.com/gCoHe5OZNhgJQUanawHNbza1oX5CafoJXz20cLi_Ad1B3aZ5JCJEF3MC8CZHhXheoShG--ptVWakCVU=w1600-h752)
 * *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 
-![Choices for the dropdown reading log option.](https://lh3.googleusercontent.com/T9fl1zthgFVt1inQazxVEQBsus5zfHRn5CFzY6tywPmmnOKkwQEJnmAbpr1M97op_UOIl_yEJJVQVc4=w1600-h752)
+![Choices for the dropdown reading log option.](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog4.jpg)
 
 ***
 
