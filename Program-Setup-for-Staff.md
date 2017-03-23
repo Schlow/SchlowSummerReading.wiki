@@ -40,7 +40,7 @@ Types of Reading Logs:
   * **You cannot use the "Consecutive Days Read" Quest function with this log.**
 * Daily Reading Log:
   * Patrons can click on a day and fill in the fields ONCE for every day of the program.
-    *Logs cannot be submitted for days in the future -- only the current day and past days.
+    * Logs cannot be submitted for days in the future -- only the current day and past days.
     * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
   * You can use the Consecutive Days read Quest function with this log.
 
@@ -52,7 +52,7 @@ After you select the type, you can select the fields to add to the log (what que
 * Date (Puts in a small calendar and day for date selection. This field is useful for the Regular Reading Log).
 * Number (Minutes read, Pages, etc.)
   * **You can designate a minimum or maximum value for the number field.** 
-  * *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutes in a day)
+    *Ex. If you want how many minutes read in one day, you may want to set limits of min: 0 and max: 1440 (total # of minutes in a day)
   * If a patron enters something like 2.56, the .56 will be automatically discarded.
 * Checkbox (The name should be the question you want answered by checking a box for yes or leaving it blank for no).
   * Ex. "Did you read 20 minutes today?" or "Are you done reading for today?"
@@ -61,7 +61,7 @@ After you select the type, you can select the fields to add to the log (what que
 * Dropdown (You can enter multiple options to choose from a drop down list)
   * The name will be the question or prompt. After you add it, a "Choices" box will appear that you can use to add all the possible dropdown selections.
 ![Reading log field types created, and choices box for Dropdown option is visible.](hhttps://github.com/Schlow/SchlowSummerReading/blob/master/readinglog3.jpg)
-* *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
+  *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 
 ![Choices for the dropdown reading log option.](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog4.jpg)
 
