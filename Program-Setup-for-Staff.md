@@ -79,9 +79,9 @@ Depending on whether you are setting up Prize Drawing entries, or a physical pri
 
 * Physical Prize (Tickets, coupons, free book, etc.)
 
-![First prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprizes1.jpg)
+![First prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprize1.jpg)
 
-![Second prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprizes2.jpg)
+![Second prize setup screen for physical prizes.](https://github.com/Schlow/SchlowSummerReading/blob/master/physicalprize2.jpg)
 
 * Prize Drawing entries
 * Remember to click the "Prize displays as entry" box to make it entries instead of a physical prize.
