@@ -29,6 +29,8 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 ![The reading log setup screen](https://lh3.googleusercontent.com/3iLtqIUCbzJDL0qhPUDChuY626OuBoMaMkdAIL80GQSj5ZuoSH2xCHgcVnjtsKCpaRxaIoI3DhtHLKM=w1600-h752)
 
+**If you plan to reuse your reading log in the future, click on Create New Template at the bottom. Then you can load the Reading log from the template into your program.
+
 Types of Reading Logs:
 * Regular Reading Log:
 * * Patrons can submit reading logs for the same day multiple times.
@@ -59,8 +61,8 @@ After you select the type, you can select the fields to add to it (what question
 * Dropdown (You can enter multiple options to choose from a drop down list)
 * * The name will be the question or prompt. After you add it, a "Choices" box will appear that you can use to add all the possible dropdown selections.
 ![Reading log field types created, and choices box for Dropdown option is visible.](https://lh3.googleusercontent.com/gCoHe5OZNhgJQUanawHNbza1oX5CafoJXz20cLi_Ad1B3aZ5JCJEF3MC8CZHhXheoShG--ptVWakCVU=w1600-h752)
+* *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 
-Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 ![Choices for the dropdown reading log option.](https://lh3.googleusercontent.com/T9fl1zthgFVt1inQazxVEQBsus5zfHRn5CFzY6tywPmmnOKkwQEJnmAbpr1M97op_UOIl_yEJJVQVc4=w1600-h752)
 
 ***
