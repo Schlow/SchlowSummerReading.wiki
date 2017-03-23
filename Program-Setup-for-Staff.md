@@ -1,4 +1,4 @@
-# Program Setup Overview:
+### <a name="top"># Program Setup Overview:</a>
 
 1. Create **[Program](#programcreation)** in the admin side of SRP-Dev for testing.
 1. 1. Create (or load template for) **[Reading Log](#readinglog)**
@@ -90,8 +90,7 @@ Set up will be slightly different for a Prize Drawing entries versus a physical 
 
 ![First prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries1.jpg)
 
-![Second prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master
-/prizeentries2.jpg)
+![Second prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries2.jpg)
 
 ![Third prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries3.jpg)
 ***
@@ -111,7 +110,7 @@ Quest Types:
 * * *The entry will not be case sensitive.
 
 * **Mini-Programs** -- This should be used when you want to record multiple boxes of information. 
-* * Important note: You can only award a prize once with this quest. So, it should be used to track progress towards a singular goal (50 books read, 3500 pages read, 10 books reviewed).
+* * Important note: You can only award a prize once with this quest. So, it should be used to track progress towards a specified goal (50 books read, 3500 pages read, 10 books reviewed) -- no custom goals can be made here.
 * * For this quest, you can only designate one box to be tracked to award a prize.
 * * This quest is ideal to create a second reading log to record all the titles a patron has read (in case you do not track those in your reading log).
 * * Each box can be either a Text or Number field.
