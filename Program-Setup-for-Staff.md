@@ -19,15 +19,15 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 
 ## <a name="programcreation">Program Creation</a>
 
-![The first screen of the Program setup Wizard](https://lh6.googleusercontent.com/AOsM19b3IVqd1yps-eFJ2MGu_FrUWks06aIQuRVVe76sNqpugIpCngYsK6BaydPvKfS7jYZIEHH-K1I=w1600-h752)
-![The second screen of the Program setup Wizard](https://lh6.googleusercontent.com/obL4mWCErjDgjlJXL79-lvRzDwHMPjrmtYj3-57L1h_YPFF1IJUIsqgt91ayh4chs0l7ONZ6T9-YsFI=w1600-h752)
-![The final screen of the Program setup Wizard](https://lh5.googleusercontent.com/u44bHP6u82RSyKv6Zd5_h_rtZph1jiyO6cgDJt1BYnjV9ESvlu6HIlhmKMGYklBRW9Ht8OoTR2iubfg=w1600-h752)
+![The first screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation1.jpg)
+![The second screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation2.jpg)
+![The final screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation3.jpg)
 
 ***
 
 ## <a name="readinglog">Reading Log</a>
 
-![The reading log setup screen](https://lh3.googleusercontent.com/3iLtqIUCbzJDL0qhPUDChuY626OuBoMaMkdAIL80GQSj5ZuoSH2xCHgcVnjtsKCpaRxaIoI3DhtHLKM=w1600-h752)
+![The reading log setup screen](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog1.jpg)
 
 **If you plan to reuse your reading log in the future, click on Create New Template at the bottom. Then you can load the Reading log from the template into your program.
 
@@ -42,7 +42,7 @@ Types of Reading Logs:
 * * *Logs cannot be submitted for days in the future -- only the current day and past days.
 * * * **This is not a good log to use when you want information about what patrons are reading**, this is better for questions like "Did you read 20 minutes today?".
 * * You can use the Consecutive Days read Quest function with this log.
-![The reading log field setup screen](https://lh5.googleusercontent.com/xiYOEqKvO8OccDftFKKWiQErSuKjljNrkIDYoqPuCOeVt3QoKkNk3q66614CfjKx29rCns8Y5atxS-0=w1600-h752)
+![The reading log field setup screen](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog2.jpg)
 
 
 Field Types: 
@@ -60,7 +60,7 @@ After you select the type, you can select the fields to add to it (what question
 * * *I.E. When a patron has only read 15 minutes (and not 20) and the Checkbox is required, they will see they cannot submit the log that day until they can say they've read 20 minutes. **If it isn't required, they can leave it unchecked, submit it, and then never be able to get credit for the 20 minutes they've read.**
 * Dropdown (You can enter multiple options to choose from a drop down list)
 * * The name will be the question or prompt. After you add it, a "Choices" box will appear that you can use to add all the possible dropdown selections.
-![Reading log field types created, and choices box for Dropdown option is visible.](https://lh3.googleusercontent.com/gCoHe5OZNhgJQUanawHNbza1oX5CafoJXz20cLi_Ad1B3aZ5JCJEF3MC8CZHhXheoShG--ptVWakCVU=w1600-h752)
+![Reading log field types created, and choices box for Dropdown option is visible.](hhttps://github.com/Schlow/SchlowSummerReading/blob/master/readinglog3.jpg)
 * *Add options by clicking on "Add New Options" and fill in the box. After all your boxes are added, click update.
 
 ![Choices for the dropdown reading log option.](https://github.com/Schlow/SchlowSummerReading/blob/master/readinglog4.jpg)
