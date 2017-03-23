@@ -75,7 +75,7 @@ After you select the type, you can select the fields to add to the log (what que
 You need to create your Prizes before you create the Quests to award them.
 
 Prize Types: 
-Depending on whether you are setting up Prize Drawing entries, or a physical prize the patron will come in to claim, you'll do it slightly differently. **Remember to click the "Visible to Users?" box so it shows up for patrons.** There may be instances where you will want to hide prize drawings after they have been awarded & picked up.
+Set up will be slightly different for a Prize Drawing entries versus a physical prize the patron will come in to claim. **Remember to click the "Visible to Users?" box at the end so it shows up for patrons.** There may be instances where you will want to hide prize drawings after they have been awarded & picked up.
 
 * Physical Prize (Tickets, coupons, free book, etc.)
 
@@ -101,10 +101,26 @@ Depending on whether you are setting up Prize Drawing entries, or a physical pri
 After your prizes are setup, you can begin to create Quests -- the rules for when the program will award the prize to the patrons.
 
 Quest Types:
-* Quest
-* Interactive Quest
-* Mini-Programs
+* **Quest** -- This quest should be used to award prizes when:
+* * A patron registers for the program.
+* * Based on updates the patron makes to their reading logs.
 
+* **Interactive Quest** -- This quest should be used for patrons to enter a single box of information. You can decide whether to accept any value or designate a correct answer the submission must match.
+* * Ex. Enter the title of your favorite book. What fantasy book did you read?
+* * By selecting the "Will there be a code or password to check? box, the information entered will be checked against a correct answer you set up in the quest. The entry will not be accepted if it doesn't match.
+* * *The entry will not be case sensitive.
+
+* **Mini-Programs** -- This should be used when you want to record multiple boxes of information. 
+* * Important note: You can only award a prize once with this quest. So, it should be used to track progress towards a singular goal (50 books read, 3500 pages read, 10 books reviewed).
+* * For this quest, you can only designate one box to be tracked to award a prize.
+* * This quest is ideal to create a second reading log to record all the titles a patron has read (in case you do not track those in your reading log).
+* * Each box can be either a Text or Number field.
+![First Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest1.jpg)
+
+![Second Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master
+/miniprogquest2.jpg)
+
+![Third Mini-Programs setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/miniprogquest3.jpg)
 ***
 
 ## <a name="exportimport">Export/Import Program</a>
