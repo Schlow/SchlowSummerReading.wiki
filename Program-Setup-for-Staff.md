@@ -23,6 +23,7 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 ![The second screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation2.jpg)
 ![The final screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation3.jpg)
 
+[Return to top](#top)
 ***
 
 ## <a name="readinglog">Reading Log</a>
