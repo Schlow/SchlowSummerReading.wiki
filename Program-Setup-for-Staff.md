@@ -90,7 +90,7 @@ Set up will be slightly different for a Prize Drawing entries versus a physical 
 
 * Prize Drawing entries
 * Remember to click the "Prize displays as entry" box to make it entries instead of a physical prize.
-* * If you want the patrons to select which prizes they want to be eligible to win via these entries, **do not include those in this Prize Drawing entry setup.** You'll need to create a second prize, which will be set up as a physical prize. On that second prize, you'll fill in the choices.
+  * If you want the patrons to select which prizes they want to be eligible to win via these entries, **do not include those in this Prize Drawing entry setup.** You'll need to create a second prize, which will be set up as a physical prize. On that second prize, you'll fill in the choices.
 
 
 ![First prize drawing entry setup screen.](https://github.com/Schlow/SchlowSummerReading/blob/master/prizeentries1.jpg)
@@ -108,13 +108,32 @@ Set up will be slightly different for a Prize Drawing entries versus a physical 
 After your prizes are setup, you can begin to create Quests -- the rules for when the program will award the prize to the patrons.
 
 Quest Types:
+* **Quest** -- This quest can be used when you want to award prizes when someone registers for a program or based on their **Reading Log** entries.
+* **Interactive Quest** -- This quest requires the patron to fill in a box once via the Quest tab. The box can allow any submission, or, if you'd like, it can require a correct answer.
+* **Mini-Program Quest** -- This quest requires the patron to fill in one or more boxes multiple times via the Quest tab, and can function like a second reading log. This is useful for things like submitting book reviews, or keeping a list of titles read (especially useful when using the Daily Reading Log).
+
+Each quest needs to have one or more criteria (a.k.a. steps) that the patron will fulfill to complete the quest and get the prize. A prize can be awarded when a single criteria is fulfilled, as well as when all the criteria in the quest have been completed. 
+
+**Target versus Interval:** You can make the criteria look for a single "target" -- ex. 50 titles read, 20 days read, 500 minutes read. Or you can set the criteria to award a prize when they do a task a specified number of times: for every 5 books read, for every 5 days read, or every 100 minutes read. 
+
+**Quests can repeat:** By checking a box, 
+
 * **Quest** -- This quest should be used to award prizes when:
-* * A patron registers for the program.
-* * Based on updates the patron makes to their reading logs.
+  * A patron registers for the program.
+  * Based on reading logs entries:
+    * How many entries have been done
+    * How many consecutive days logs have been done (using Daily Reading Log only)
+    * What information was entered into a field: 
+      * You can search for a specific word or phrase in a field
+        * If you are asking the patron to record a genre, it is a good idea to create a dropdown field with the possible genres as choices. This way you do not have to worry about a patron misspelling a genre and not getting credit for it.
+      * Number values
+
+
+
 
 * **Interactive Quest** -- This quest should be used for patrons to enter a single box of information. You can decide whether to accept any value or designate a correct answer the submission must match.
-* * Ex. Enter the title of your favorite book. What fantasy book did you read?
-* * By selecting the "Will there be a code or password to check? box, the information entered will be checked against a correct answer you set up in the quest. The entry will not be accepted if it doesn't match.
+* * Ex. Enter the title of your favorite book or What fantasy book did you read?
+* * By selecting the "Will there be a code or password to check?" box, the information entered will be checked against a correct answer you set up in the quest. The entry will not be accepted if it doesn't match.
 * * *The entry will not be case sensitive.
 
 * **Mini-Programs** -- This should be used when you want to record multiple boxes of information. 
