@@ -1,8 +1,12 @@
 **How is user age calculated?**
 
-When someone registers, it asks for their birth year. Then it takes the current year and subtracts their birth year. We do not ask for Month or Day because of data security concerns. 
+When someone registers, it asks for their birth year. The SRP program calculates ages this way:
 
-Every user stays the same age from January 1st-December 31st, regardless of when their birthday falls.
+Current Year - Birth year 
+
+**We do not ask for Month or Day because of data security concerns.**
+
+Thus, every user stays the same age from January 1st-December 31st, regardless of when their birthday falls. Every user will be one year older on January 1st.
 
 Ex. Sally is born June 24, 2004, the current year is 2017. 
 
