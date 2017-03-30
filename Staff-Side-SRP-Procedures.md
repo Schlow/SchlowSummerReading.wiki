@@ -1,10 +1,12 @@
-**What to do when a patron picks up a prize** 
-**How to reset a user password** 
-**How to edit someone's name, e-mail, or other profile information** 
-**How to reset a user quest** 
-**How to manually award a prize** 
-**How is user age calculated?** 
+* **What to do when a patron picks up a prize**
+* **How to reset a user password** 
+* **How to edit someone's name, e-mail, or other profile information** 
+* **How to reset a user quest** 
+* **How to manually award a prize** 
+* **How is user age calculated?** 
 
+
+***
 
 **How is user age calculated?**
 When someone registers, it asks for their birth year. The SRP program calculates ages by taking the Current Year minus Birth year.
