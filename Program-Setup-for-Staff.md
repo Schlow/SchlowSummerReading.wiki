@@ -22,7 +22,7 @@ Links and other testing information can be found in the [Custom SRP Program Setu
 ![The first screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation1.jpg)
 ![The second screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation2.jpg)
 
-**When setting the maximum age, remember that to add one year to your advertised maximum age. Someone who is 12 and turning 13 in June is considered 13 for the whole year (age = current year - birth year). So, if your advertised age range is 0-12, you'll want to set it to be 0-13.**
+**When setting the maximum age, remember to add one year more to your advertised maximum age. Someone who is 12 and turning 13 in June is considered 13 for the whole year (age = current year - birth year). So, if your advertised age range is 0-12, you'll want to set it to be 0-13.**
 ![The final screen of the Program setup Wizard](https://github.com/Schlow/SchlowSummerReading/blob/master/programcreation3.jpg)
 
 [Return to top](#top)
