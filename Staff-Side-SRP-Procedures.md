@@ -1,3 +1,4 @@
+### Overview of Staff Side SRP procedures covered here:
 * **What to do when a patron picks up a prize**
 * **How to reset a user password** 
 * **How to edit someone's name, e-mail, or other profile information** 
