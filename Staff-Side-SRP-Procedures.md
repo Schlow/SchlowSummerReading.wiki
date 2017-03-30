@@ -1,9 +1,9 @@
-**What to do when a patron picks up a prize**
-**How to reset a user password**
-**How to edit someone's name, e-mail, or other profile information**
-**How to reset a user quest**
-**How to manually award a prize**
-**How is user age calculated?**
+**What to do when a patron picks up a prize** 
+**How to reset a user password** 
+**How to edit someone's name, e-mail, or other profile information** 
+**How to reset a user quest** 
+**How to manually award a prize** 
+**How is user age calculated?** 
 
 
 **How is user age calculated?**
